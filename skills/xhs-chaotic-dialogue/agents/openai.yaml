@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书梗聊生成器"
+  short_description: "批量生成高密度梗化聊天，对象默认朋友，可指定统一人物类型"
+  default_prompt: "Use $xhs-chaotic-dialogue to write batches of Xiaohongshu-style chaotic funny chat dialogues. Default to friends. If the user specifies 父母、同事、朋友、闺蜜、兄弟、女朋友、男朋友, keep the whole batch to that single relationship type."
