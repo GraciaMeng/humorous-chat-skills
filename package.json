@@ -1,0 +1,27 @@
+{
+  "name": "humorous-chat-skills",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "sync:skills": "tsx src/sync-skills.ts",
+    "dev:skills": "tsx src/sync-skills.ts --watch"
+  },
+  "keywords": ["humorous-chat", "skills"],
+  "author": "GraciaMeng",
+  "homepage": "https://github.com/GraciaMeng",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GraciaMeng/humorous-chat-skills.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GraciaMeng/humorous-chat-skills/issues"
+  },
+  "license": "ISC",
+  "packageManager": "pnpm@10.14.0",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.0"
+  }
+}

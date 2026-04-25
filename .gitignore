@@ -1,0 +1,17 @@
+.DS_Store
+.agents/
+.claude/
+.codex/
+.cursor/
+.idea/
+.vscode/
+node_modules/
+dist/
+build/
+coverage/
+*.log
+*.tmp
+*.temp
+.env
+.env.*
+!.env.example
