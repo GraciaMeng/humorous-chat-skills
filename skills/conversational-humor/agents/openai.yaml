@@ -1,0 +1,4 @@
+interface:
+  display_name: "Conversational Humor"
+  short_description: "日常聊天幽默表达与续聊话术助手"
+  default_prompt: "Use $conversational-humor to make this daily conversation reply warmer, funnier, and still natural."
