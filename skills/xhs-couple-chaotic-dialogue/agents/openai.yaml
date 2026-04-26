@@ -1,0 +1,4 @@
+interface:
+  display_name: "情侣梗聊生成器"
+  short_description: "批量生成小红书感情侣聊天截图式多句连发抽象幽默对话"
+  default_prompt: "Use $xhs-couple-chaotic-dialogue to write batches of Xiaohongshu-style chaotic funny couple chats, keeping every batch to either 女朋友 or 男朋友 and using short multi-message blocks."
